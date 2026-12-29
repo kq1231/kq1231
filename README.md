@@ -10,8 +10,7 @@ AI is where I'm strongest. I work with Claude, GLM, DeepSeek and Kimi every day,
 
 | Project | What it gives you |
 | :-- | :-- |
-| [**Riverpod Architecture Starter**](https://github.com/kq1231/riverpod_architecture_starter) | A Flutter app to clone and rename: feature-first layers, flavors, typed routes and a startup flow with retry. |
-| [**BLoC Clean Architecture Starter**](https://github.com/kq1231/bloc_clean_architecture_starter) | The same app built with Cubit, use cases and get_it, so you can compare the two approaches line by line. |
+| [**Flutter Riverpod Starter**](https://github.com/kq1231/flutter_riverpod_starter) | A minimal app to start new ones from, with Riverpod Generator, GoRouter and tests, plus seven skills that teach AI coding tools to build on it the same way. |
 | [**dictate**](https://github.com/kq1231/dictate) | Press a hotkey anywhere in Windows and speak. The text appears live, then lands in the app you were using. Rust, with a local speech model. |
 | [**Audify Plus**](https://github.com/kq1231/audify-plus) | Record, play and Opus-encode audio from Node.js, with prebuilt binaries for Windows, macOS and Linux. [On npm](https://www.npmjs.com/package/@voicehype/audify-plus). |
 | [**Background image uploads**](https://github.com/kq1231/work_manager_img_upload_demo) | What really happens to background work on iOS and Android, worked out in a Flutter app with an offline queue. |
